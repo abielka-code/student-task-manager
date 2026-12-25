@@ -281,4 +281,4 @@ MVP (Minimum Viable Product) — мінімальна життєздатна в�
 
 ## Документація 
 
-[Опис програмного продукту] (docs/product-description.md)
+- [Опис програмного продукту](docs/product-description.md)
