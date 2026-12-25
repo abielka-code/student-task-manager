@@ -278,3 +278,7 @@ MVP (Minimum Viable Product) — мінімальна життєздатна в�
 - Перевірити форму на телефоні.
 
 [Канбан дошка TaskFlow Student](https://github.com/users/abielka-code/projects/1/views/1)
+
+## Документація 
+
+[Опис програмного продукту] (docs/product-description.md)
